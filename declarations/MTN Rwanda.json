@@ -1,0 +1,11 @@
+{
+  "name": "MTN Rwanda",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.mtn.co.rw/data-protection-and-privacy-notice/",
+      "select": [
+        ".elementor-widget-text-editor .elementor-widget-container"
+      ]
+    }
+  }
+}

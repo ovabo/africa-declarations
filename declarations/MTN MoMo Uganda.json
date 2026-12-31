@@ -1,0 +1,14 @@
+{
+  "name": "MTN MoMo Uganda",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://www.mtn.co.ug/terms-and-conditions/mtn-momo-terms-and-conditions/",
+      "select": [
+        ".tab-content-container"
+      ],
+      "remove": [
+        "img"
+      ]
+    }
+  }
+}

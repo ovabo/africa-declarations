@@ -1,0 +1,14 @@
+{
+  "name": "MTN Uganda",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.mtn.co.ug/privacy-policy/",
+      "select": [
+        ".tab-content-container"
+      ],
+      "remove": [
+        "img"
+      ]
+    }
+  }
+}

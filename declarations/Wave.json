@@ -1,0 +1,11 @@
+{
+  "name": "Wave",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.wave.com/en/privacy/",
+      "select": [
+        "#legalPage"
+      ]
+    }
+  }
+}

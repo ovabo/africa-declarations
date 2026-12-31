@@ -1,0 +1,17 @@
+{
+  "name": "Paymob",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://paymob.com/support/privacy-policy",
+      "select": [
+        "[class*=styles_desktopText]"
+      ]
+    },
+    "Terms of Service": {
+      "fetch": "https://paymob.com/support/Terms",
+      "select": [
+        "[class*=styles_desktopText]"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Cowrywise",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://cowrywise.com/privacy",
+      "select": [
+        ".content-body"
+      ]
+    },
+    "Terms of Service": {
+      "fetch": "https://cowrywise.com/terms",
+      "select": [
+        ".content-body"
+      ]
+    }
+  }
+}
