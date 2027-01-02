@@ -5,13 +5,15 @@
       "fetch": "https://flutterwave.com/ng/privacy-notice",
       "select": [
         ".page__content__data"
-      ]
+      ],
+      "executeClientScripts": false
     },
     "Terms of Service": {
       "fetch": "https://flutterwave.com/ng/terms",
       "select": [
         ".page__content__data"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

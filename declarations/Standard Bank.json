@@ -5,7 +5,8 @@
       "fetch": "https://www.standardbank.co.za/southafrica/personal/about-us/legal/privacy-statement",
       "select": [
         ".accordion-version-two__container"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

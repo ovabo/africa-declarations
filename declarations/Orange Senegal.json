@@ -9,7 +9,8 @@
       "remove": [
         "nav",
         "[class*=breadcrumb]"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

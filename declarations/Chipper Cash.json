@@ -5,7 +5,8 @@
       "fetch": "https://support.chippercash.com/en/articles/5920971-terms-of-use-general",
       "select": [
         "article"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

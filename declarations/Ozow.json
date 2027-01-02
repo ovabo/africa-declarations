@@ -6,7 +6,8 @@
       "select": [
         ".privacy-content-text-1",
         ".privacy-content-inner-table"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

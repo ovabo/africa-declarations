@@ -5,13 +5,15 @@
       "fetch": "https://www.piggyvest.com/privacy",
       "select": [
         "main"
-      ]
+      ],
+      "executeClientScripts": false
     },
     "Terms of Service": {
       "fetch": "https://www.piggyvest.com/terms",
       "select": [
         "main"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

@@ -5,13 +5,15 @@
       "fetch": "https://paymob.com/support/privacy-policy",
       "select": [
         "[class*=styles_desktopText]"
-      ]
+      ],
+      "executeClientScripts": false
     },
     "Terms of Service": {
       "fetch": "https://paymob.com/support/Terms",
       "select": [
         "[class*=styles_desktopText]"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }

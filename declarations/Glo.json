@@ -5,13 +5,15 @@
       "fetch": "https://www.gloworld.com/ng/policies",
       "select": [
         "#privacy-policy"
-      ]
+      ],
+      "executeClientScripts": false
     },
     "Terms of Service": {
       "fetch": "https://www.gloworld.com/ng/terms-and-conditions",
       "select": [
         ".content-container .section-white"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }
