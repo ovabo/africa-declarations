@@ -5,7 +5,7 @@ description: |
   The **Africa** collection tracks changes to the terms and privacy policies of banks, payment apps and telecoms used in African countries.
 
   Services in Kenya are left to the Kenya collection, which already covers them.
-declarations: https://github.com/ovabo/africa-declarations
+declarations: https://github.com/ovabor/africa-declarations
 versions: https://github.com/ovabor/africa-versions
 languages: [en, fr]
 jurisdictions: [NG, GH, UG, RW, ZA, EG, SN]
