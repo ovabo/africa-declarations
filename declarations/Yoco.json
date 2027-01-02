@@ -5,7 +5,8 @@
       "fetch": "https://www.yoco.com/za/legal/privacy-policy/",
       "select": [
         "main"
-      ]
+      ],
+      "executeClientScripts": false
     }
   }
 }
