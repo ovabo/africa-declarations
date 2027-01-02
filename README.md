@@ -4,7 +4,7 @@ Banks, payment apps and telecoms change their terms and privacy policies, and fe
 
 It is a new, independent collection. It is not run or endorsed by Open Terms Archive or by any service listed here.
 
-Every page listed here was read successfully on 31 December 2026. Regular tracking has not started yet, so there is no public history to browse.
+The pages have been read once a day since 2 January 2027. Every version is in [africa-versions](https://github.com/ovabor/africa-versions), and its [status page](https://github.com/ovabor/africa-versions/blob/main/STATUS.md) lists the pages we could not read.
 
 ## Services
 
@@ -25,10 +25,11 @@ For Kenya, use the [Kenya collection](https://github.com/OpenTermsArchive/kenya-
 
 - **Topic:** banks, payment apps and telecoms used in African countries.
 - **Languages:** English where the service publishes it, otherwise the language it does publish.
-- **Pages:** public pages only. We leave out a service that refuses automated visits, and never work around its refusal.
+- **Pages:** public pages only. We do not add a service that refuses automated visits, and never work around a refusal.
 
 ## Known limits
 
+- Cowrywise’s website refuses visits from GitHub, where the daily reading runs, so its pages are listed but have no versions.
 - Ozow’s privacy page also holds its payment terms, so both are in one document.
 - Paymob publishes one page with a version for each country, one after another.
 - MTN MoMo Uganda has a separate entry because its terms are not MTN Uganda’s own.

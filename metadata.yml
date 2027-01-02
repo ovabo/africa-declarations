@@ -6,6 +6,7 @@ description: |
 
   Services in Kenya are left to the Kenya collection, which already covers them.
 declarations: https://github.com/ovabo/africa-declarations
+versions: https://github.com/ovabor/africa-versions
 languages: [en, fr]
 jurisdictions: [NG, GH, UG, RW, ZA, EG, SN]
 governance:
