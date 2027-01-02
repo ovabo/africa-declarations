@@ -1,0 +1,51 @@
+# Declarations of terms tracked in the *Africa* collection
+
+Banks, payment apps and telecoms change their terms and privacy policies, and few people notice. This collection says where those pages are, so that [Open Terms Archive](https://opentermsarchive.org) can read them and keep every version.
+
+It is a new, independent collection. It is not run or endorsed by Open Terms Archive or by any service listed here.
+
+The pages have been read once a day since 2 January 2027. Every version is in [africa-versions](https://github.com/ovabor/africa-versions), and its [status page](https://github.com/ovabor/africa-versions/blob/main/STATUS.md) lists the pages we could not read.
+
+## Services
+
+| Country | Services |
+| --- | --- |
+| Nigeria | Cowrywise, Flutterwave, Glo, Kuda, PiggyVest |
+| Ghana | MTN Ghana |
+| Uganda | MTN Uganda, MTN MoMo Uganda |
+| Rwanda | MTN Rwanda |
+| South Africa | Ozow, Standard Bank, Vodacom South Africa, Yoco |
+| Egypt | Paymob, Vodafone Egypt |
+| Senegal | Orange Senegal |
+| Several countries | Chipper Cash, Wave |
+
+For Kenya, use the [Kenya collection](https://github.com/OpenTermsArchive/kenya-declarations) by [Clifford Ouma](https://github.com/Cli4d).
+
+## Scope
+
+- **Topic:** banks, payment apps and telecoms used in African countries.
+- **Languages:** English where the service publishes it, otherwise the language it does publish.
+- **Pages:** public pages only. We do not add a service that refuses automated visits, and never work around a refusal.
+
+## Known limits
+
+- Cowrywise’s website refuses visits from GitHub, where the daily reading runs, so its pages are listed but have no versions.
+- Ozow’s privacy page also holds its payment terms, so both are in one document.
+- Paymob publishes one page with a version for each country, one after another.
+- MTN MoMo Uganda has a separate entry because its terms are not MTN Uganda’s own.
+
+## Add or correct a service
+
+Add a file in `declarations/`, then run it on your computer and read the result in `data/versions/` before opening a pull request:
+
+```sh
+npm install
+npm start -- --services "Name of the service"
+npm test
+```
+
+The [Open Terms Archive documentation](https://docs.opentermsarchive.org/contributing-terms/) explains the file format.
+
+## License
+
+The code and declarations are under the [GNU Affero General Public License v3.0](./LICENSE). The terms themselves belong to the services that wrote them.

@@ -1,0 +1,15 @@
+{
+  "name": "Orange Senegal",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.orange.sn/conditions-generales/politique-confidentialite",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        "nav",
+        "[class*=breadcrumb]"
+      ]
+    }
+  }
+}

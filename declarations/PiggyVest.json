@@ -1,0 +1,17 @@
+{
+  "name": "PiggyVest",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.piggyvest.com/privacy",
+      "select": [
+        "main"
+      ]
+    },
+    "Terms of Service": {
+      "fetch": "https://www.piggyvest.com/terms",
+      "select": [
+        "main"
+      ]
+    }
+  }
+}

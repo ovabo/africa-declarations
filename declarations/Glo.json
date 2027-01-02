@@ -1,0 +1,17 @@
+{
+  "name": "Glo",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.gloworld.com/ng/policies",
+      "select": [
+        "#privacy-policy"
+      ]
+    },
+    "Terms of Service": {
+      "fetch": "https://www.gloworld.com/ng/terms-and-conditions",
+      "select": [
+        ".content-container .section-white"
+      ]
+    }
+  }
+}

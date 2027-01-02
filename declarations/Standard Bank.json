@@ -1,0 +1,11 @@
+{
+  "name": "Standard Bank",
+  "terms": {
+    "Privacy Policy": {
+      "fetch": "https://www.standardbank.co.za/southafrica/personal/about-us/legal/privacy-statement",
+      "select": [
+        ".accordion-version-two__container"
+      ]
+    }
+  }
+}
