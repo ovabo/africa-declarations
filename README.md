@@ -25,7 +25,7 @@ For Kenya, use the [Kenya collection](https://github.com/OpenTermsArchive/kenya-
 
 - **Topic:** banks, payment apps and telecoms used in African countries.
 - **Languages:** English where the service publishes it, otherwise the language it does publish.
-- **Pages:** public pages only. We do not add a service that refuses automated visits, and never work around a refusal. When a website refuses, the engine would try again with a browser made to look like a person, so every page here has `"executeClientScripts": false`, which stops that. Keep it in each new file.
+- **Pages:** public pages only. We do not add a service that refuses automated visits, and never work around a refusal. When a website refuses, the engine would try again with a browser made to look like a person, so every page here has `"executeClientScripts": false`, which stops that. Keep it in each new file. The engine may still ask for a page a second time in the same way, in case the first error was a passing fault.
 
 ## Known limits
 
